@@ -12,7 +12,7 @@ st.markdown(
 
 #Input Data
 with st.form ("form_prediksi"):
-    luas_m2 = st.number_input("Luas Rumah (m²)", min_value=1.0, value=None, placeholder="Masukkan luas rumah")
+    luas_m2 = st.number_input("Luas Rumah (m²)", min_value=1, value=None, placeholder="Masukkan luas rumah")
     kamar = st.number_input("Jumlah Kamar Tidur", min_value=1, value=None, placeholder="Masukkan jumlah kamar")
     kamar_mandi = st.number_input("Jumlah Kamar Mandi", min_value=1, value=None, placeholder="Masukkan jumlah kamar mandi")
     usia_rumah = st.number_input("Usia Rumah (tahun)", min_value=0, value=None, placeholder="Masukkan usia rumah")
